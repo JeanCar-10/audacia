@@ -2702,6 +2702,38 @@ iniciarBaseDatos()
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+<audio id="audioBienvenida" preload="auto">
+    <source src="audio/bienvenida.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const audio = document.getElementById("audioBienvenida");
+
+    setTimeout(() => {
+        audio.currentTime = 0;
+        audio.play().catch(error => {
+            console.log("El navegador bloqueó la reproducción automática.");
+        });
+    }, 10000);
+});
+</script>
+
+
+
+
+  
   
   
 </body>
