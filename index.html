@@ -903,7 +903,7 @@ async function obtenerRecursosSupabase() {
                     await clienteSupabase
                         .storage
                         .from("audacia-archivos")
-                        .createSignedUrl(recurso.storage_path, 3600);
+                        .createSignedUrl(recurso.storage_path, 604800);
 
                 if (errorArchivo) {
                     console.error(
